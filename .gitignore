@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Keep preprocessing object required for predictions
+!data/processed/preprocessor.pkl
+
+# Model artifacts
+models/*
+
+# Keep final model and classification threshold
+!models/xgboost_churn_model.pkl
+!models/classification_threshold.pkl
+
+# Environment variables
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
